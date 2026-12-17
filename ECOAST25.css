@@ -1,0 +1,44 @@
+section{
+    background-image:url("https://dzkl30dwvbik9zyk.public.blob.vercel-storage.com/i/SP0mMvFh1x-mMaFzqCqwfeD1dluMzLPKhhiK3GTyx.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity:1;
+    content:"";
+}
+
+.aboutus{
+    color:darkblue;
+    font-family:serif;
+    
+}
+.TITLE{
+    font-size:36px;
+    font-weight:bold;
+    border-radius:25%;
+    background-color:mediumblue;
+    color:aliceblue;
+}
+.ABOUTUS1{
+    opacity: 1;
+}
+.ABOUTUS2{
+    opacity: 1;
+}
+
+.eng{
+    color:black;
+    font-weight:bold;
+}
+.chi{
+    color:black;
+    font-weight:bold;
+}
+.aboutus{
+    border:0px;
+    object-position: center;
+    align-items: center;
+}
+.eng,.chi,.img1,.img2{
+    border:0px;
+}

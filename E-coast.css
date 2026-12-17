@@ -1,0 +1,134 @@
+*{
+  padding:0;
+  margin:0;
+  font-family:monospace;
+}
+ul{
+  list-style: none;
+  background:#40E0D0;
+}
+ul li{
+  display:inline-block;
+  position:relative;
+}
+ul li a{
+  display:block;
+  padding:20px 25px;
+  color:#000000;
+  text-decoration:none;
+  text-align:center;
+  font-size:20px;
+}
+ul li ul.dropdown li{
+display:block;
+}
+ul li ul.dropdown{
+  width:100%;
+  background-color:#40E0D0;
+  position:absolute;
+  z-index:999;
+  display:none;
+}
+ul li a:hover{
+  background-color:#5F9EA0;
+  color:#ffffff;
+}
+ul li:hover ul.dropdown{
+  display:block;
+}
+td{
+    border:1px black solid
+}
+.navbar{
+    background:#40E0D0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.navdiv{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.logo img{
+    width:35%;
+}
+section{
+    background:transparent;
+    color: aqua;
+    font-family:monospace;
+    font-size:34px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity:0.9;
+    content:"";
+    background-blend-mode:multiply;
+    background-size:cover;
+    background-color: white;
+}
+footer{
+    background-color:aqua;
+    color:navy;
+    font-size:20px;
+    text-align: center;
+}
+
+tr,td{
+    font-size:20px;
+    font-weight: bold;
+    text-decoration-color: black;
+    text-align: center;
+    border-color:black;
+    color:black;
+}
+th{
+    background-color:cyan;
+    border: 1px solid #000000;
+}
+.ContactUs{
+    background-color:darkblue;
+}
+.CompanyN{
+    background-color:cadetblue;
+    color:aliceblue;
+}
+.Address{
+    background-color:cadetblue;
+    color:aliceblue;
+}
+iframe{
+    align-content: center;
+    margin-left:auto;
+    margin-right:auto;
+}
+.Contact{
+    align-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.eng{
+    color:black;
+    font-weight:bold;
+}
+.chi{
+    color:black;
+    font-weight:bold;
+}
+.aboutus{
+    border:0px;
+    object-position: center;
+    align-items: center;
+}
+section{
+    margin-left: auto;
+    margin-right: auto;
+}
+table{
+    margin-left:auto;
+    margin-right: auto;
+    border: 6px solid #000000;
+    
+}
+.gmap{
+    align-items: center;
+    border:0px;
+}
